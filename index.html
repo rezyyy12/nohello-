@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Не начинай чат просто с «Привет»</title>
+    <meta name="description" content="Почему не стоит начинать чат с пустого приветствия и как общаться эффективнее.">
+    <style>
+        body { font-family: 'Segoe UI', system-ui, sans-serif; max-width: 760px; margin: 40px auto; padding: 25px; background: linear-gradient(to bottom, #121212, #282828); color: #e0e0e0; line-height: 1.6; border-radius: 15px; box-shadow: 0 0 20px rgba(0,0,0,0.5); }
+        h1 { font-size: 2.5em; text-align: center; margin-bottom: 1.2em; letter-spacing: 1px; text-shadow: 0 2px 6px rgba(0,0,0,0.6); color: #ffffff; }
+        .chat { background: #1e1e1e; padding: 20px; border-radius: 15px; margin: 30px 0; font-family: monospace; box-shadow: 0 6px 18px rgba(0,0,0,0.5); transition: transform 0.3s ease, box-shadow 0.3s ease; }
+        .chat:hover { transform: translateY(-5px); box-shadow: 0 10px 25px rgba(0,0,0,0.7); }
+        .message { margin: 12px 0; transition: color 0.2s; }
+        .you { color: #bb86fc; }
+        .colleague { color: #03dac6; }
+        .time { color: #888; font-size: 0.9em; margin-left: 10px; }
+        .waiting { color: #ff5555; font-style: italic; margin: 20px 0; }
+        p { font-size: 1.15em; margin: 18px 0; }
+        footer { text-align: center; margin-top: 70px; padding: 20px; color: #777; font-size: 0.95em; border-top: 1px solid #444; }
+        a { color: #bb86fc; text-decoration: none; transition: color 0.3s; }
+        a:hover { color: #ffffff; }
+    </style>
+</head>
+<body>
+    <h1>Не начинай чат просто с «Привет»</h1>
+    
+    <p>Пишешь только приветствие человек отвечает и ждет суть. Как позвонить и молчать.</p>
+    
+    <div class="chat">
+        <div class="message you">Привет<span class="time">12:32</span></div>
+        <div class="message colleague">Привет<span class="time">12:32</span></div>
+        <div class="waiting">…ждет вопрос…</div>
+        <div class="message you">Работаю над X, хочу Y… Как лучше?<span class="time">12:34</span></div>
+        <div class="message colleague">Можно так то…<span class="time">12:35</span></div>
+    </div>
+    
+    <p>Лучше писать суть сразу ответ быстрее.</p>
+    
+    <div class="chat">
+        <div class="message you">Привет. Работаю над X, хочу Y. Как посоветуешь?<span class="time">12:32</span></div>
+        <div class="message colleague">Привет. Делай через Z…<span class="time">12:33</span></div>
+    </div>
+    
+    <p>В чате печатаем медленно, отдельные «Привет», «Ты тут?», «Пинг» только тормозят.</p>
+    
+    <p>Если не онлайн увидит суть и ответит позже.</p>
+    
+    <p>Вежливо: «Привет. Если не занят подскажи по X…»</p>
+    
+    <p>Ссылка в статусе значит, одиночные приветы игнор.</p>
+    
+    <footer>
+        Адаптировал rezyyy, 2026.<br>
+        <a href="https://github.com/rezyyy12/nohello-">github.com/rezyyy12/nohello-</a><br>
+        Вдохновлено nohello.net.
+    </footer>
+</body>
+</html>
